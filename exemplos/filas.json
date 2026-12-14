@@ -1,0 +1,1 @@
+{"filas":[{"ack":"manual","chave_idempotencia":"pedido_id","dlq":"pedidos.criados.dlq","idempotente":true,"nome":"pedidos.criados","prefetch":10,"retry":{"backoff":{"base_s":1,"jitter":true,"tipo":"exponencial"},"max":5},"ttl_s":86400},{"ack":"automatico","idempotente":false,"nome":"pagamentos.webhook","retry":{"max":"ilimitado"}}]}

@@ -1,0 +1,36 @@
+2026-12-14T09:00:00Z WARN fila=pagamentos.webhook redelivery attempt=7
+2026-12-14T09:00:00Z WARN fila=pagamentos.webhook redelivery attempt=7
+2026-12-14T09:00:00Z WARN fila=pagamentos.webhook redelivery attempt=7
+2026-12-14T09:00:00Z WARN fila=pagamentos.webhook redelivery attempt=7
+2026-12-14T09:00:00Z WARN fila=pagamentos.webhook redelivery attempt=7
+2026-12-14T09:00:00Z WARN fila=pagamentos.webhook redelivery attempt=7
+2026-12-14T09:00:00Z WARN fila=pagamentos.webhook redelivery attempt=7
+2026-12-14T09:00:00Z WARN fila=pagamentos.webhook redelivery attempt=7
+2026-12-14T09:00:00Z WARN fila=pagamentos.webhook redelivery attempt=7
+2026-12-14T09:00:00Z WARN fila=pagamentos.webhook redelivery attempt=7
+2026-12-14T09:00:00Z WARN fila=pagamentos.webhook redelivery attempt=7
+2026-12-14T09:00:00Z WARN fila=pagamentos.webhook redelivery attempt=7
+2026-12-14T09:01:00Z WARN fila=pagamentos.webhook duplicate message ignorada
+2026-12-14T09:01:00Z WARN fila=pagamentos.webhook duplicate message ignorada
+2026-12-14T09:01:00Z WARN fila=pagamentos.webhook duplicate message ignorada
+2026-12-14T09:02:00Z ERROR fila=pagamentos.webhook poison message sem destino
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok
+2026-12-14T09:03:00Z INFO fila=pedidos.criados entregue ok

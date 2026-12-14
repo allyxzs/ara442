@@ -1,0 +1,23 @@
+# YAML simples aceito pelo ARA 442 (sem âncoras nem multilinha)
+filas:
+  - nome: emails.envio
+    dlq: emails.envio.dlq
+    ack: manual
+    idempotente: false
+    ttl_s: 3600
+    retry:
+      max: 3
+      backoff:
+        tipo: fixo
+        base_s: 0
+  - nome: notificacoes.push
+    ack: manual
+    idempotente: true
+    chave_idempotencia: notificacao_id
+    ttl_s: 7200
+    retry:
+      max: 5
+      backoff:
+        tipo: exponencial
+        base_s: 2
+        jitter: true
